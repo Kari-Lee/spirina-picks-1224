@@ -1,0 +1,19 @@
+index.html
+  s_69803eb29bd1a2::t_c2d306a0d60f12 10-14,16,22-86,95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "cb5cbb2bbd38ee5cdf7aaf5785751927ccfb8145",
+  "prompts": {},
+  "sessions": {
+    "s_69803eb29bd1a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298cd-b3a6-7b31-8cfc-b1b9624cafc4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Fengjian <fengjian@MacBook-Air.local>"
+    }
+  }
+}
